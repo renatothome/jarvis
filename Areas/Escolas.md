@@ -6,7 +6,7 @@
 ## Quem estuda onde
 | Filho | Escola | Como a escola se comunica |
 |---|---|---|
-| [[Gabriel]] | Colégio Lumière | App **ClipEscola** (e-mail de clipescola@clipemail.net só traz o título; a circular vem em PDF no Google Drive) |
+| [[Gabriel]] | Colégio Lumière | App **ClipEscola** (e-mail de clipescola@clipemail.net só traz o título; a circular vem em PDF no Google Drive) + **Escolaweb** (portal/app acadêmico: notas e boletim — colegiolumiere.escolaweb.com.br; convite de acesso por e-mail em 2026-09-18) |
 | [[Catarina]] | Colégio Dom Bosco (Santo André) | Por e-mail só chegam **boletos** (financeiro@domboscosantoandre.com.br). Comunicados pedagógicos: ❓ canal a descobrir |
 | [[Pedro]] | **Colégio Arbos** (Santo André) — K2 (Educação Infantil), turma **K2A (manhã)** | E-mail de **informes@mail.arbos.com.br** com **PDF anexo** (circular mensal) + Portal do Aluno |
 
