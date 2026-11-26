@@ -21,7 +21,7 @@ Objetivo: em **2 minutos de leitura**, o Renato sabe o que importa hoje e por on
    - **Gmail**: só e-mails das últimas 24h que pedem ação dele (banco, governo, escola, trabalho).
      Ignore promoções e newsletters.
    - **Escolas** (ver `Areas/Escolas.md`): procure no Gmail comunicados das últimas 24h de
-     `clipescola@clipemail.net` (Lumière/Gabriel), `domboscosantoandre.com.br` (Catarina) e `informes@mail.arbos.com.br` / `@arbos.com.br` (Colégio
+     `clipescola@clipemail.net` (Lumière/Gabriel), `domboscosantoandre.com.br` e `no-reply@layers.education` (app **Layers**, comunicados — Catarina; leia o corpo do e-mail e, se só tiver o título, mencione e peça para ele abrir no app) e `informes@mail.arbos.com.br` / `@arbos.com.br` (Colégio
      **Arbos**, Pedro). O e-mail do ClipEscola só traz o título; se houver link do Google Drive
      (circular em PDF), leia o arquivo. O Arbos manda a circular como **PDF anexo**: baixe e leia.
      Para cada atividade nova que exija algo da família (levar algo, fantasia, evento, reunião),
