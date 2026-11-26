@@ -9,6 +9,10 @@
 - [ ] Lembrete visual: luz do escritório muda de cor antes de compromissos
 
 ## Depois
+- [ ] Comunicados da Catarina (Layers) automáticos 📅 2026-12-03 — aviso por e-mail já vinha ligado e nenhum
+  comunicado chegou no Gmail até 2026-11-26 (conta ativada nesse dia). Se até 03/12 nada chegar de
+  `no-reply@layers.education`: plano B = robô no AppDaemon do HA que entra no Layers todo dia com o login do
+  Renato (guardado por ELE nos secrets do HA) e joga comunicados novos na notificação/`todo.inbox`. Renato NÃO quer nada manual.
 - [ ] (aguardando Renato) Voz nos lembretes: ele vai escolher outro equipamento. NÃO usar TV da sala nem caixa Bose.
 - [ ] Preencher [[Eu]] (10 minutos, pode ser aos poucos)
 - [ ] Trocar a fonte do Raspberry Pi (alerta de subtensão)
