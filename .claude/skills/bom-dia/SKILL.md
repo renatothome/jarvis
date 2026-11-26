@@ -58,7 +58,15 @@ Objetivo: em **2 minutos de leitura**, o Renato sabe o que importa hoje e por on
      `id: "conta_<nome-curto-sem-espaço>"`, `repeticoes: 4`, `intervalo_min: 15`.
    - Conta que vence em 2–3 dias: só mencione no resumo, sem lembrete em camadas.
    - Quando o Renato disser que pagou, adicione "PAGO ✅" ao título do evento no Google Calendar.
-10. Commit no git: `diario: AAAA-MM-DD bom dia`.
+10. **Painel "Jarvis" no Home Assistant** (dashboard `jarvis-renato`, só o Renato vê) — sempre atualize:
+    - `input_text.set_value` em `input_text.jarvis_bom_dia` com um resumo em **até 250 caracteres**
+      (clima, compromissos com horário, avisos). Ex.: "☔ Chuvoso, 24 °C. 📅 18h buscar as crianças · …".
+    - Lista `todo.hoje`: antes, mova para a despensa (`Tarefas.md`) as prioridades de ontem **não
+      concluídas** e remova todos os itens antigos da lista (concluídos e não concluídos). Depois adicione
+      as **até 3 prioridades** de hoje, cada uma com `description: "Primeiro passo: …"`.
+    - Ao ler o vault de manhã, os itens marcados como concluídos em `todo.hoje` contam como feitos:
+      marque `[x]` na nota de ontem.
+11. Commit no git: `diario: AAAA-MM-DD bom dia`.
 
 ## Não fazer
 - Não listar todas as tarefas. Não mencionar atrasos. Não sugerir mais de 3 coisas.

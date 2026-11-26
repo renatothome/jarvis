@@ -31,7 +31,16 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
   regras de alimentação. Sabe data e hora atuais.
 - Se mudar alguma regra no CLAUDE.md, atualizar também aqui (Configurações → Dispositivos → Claude → Claude conversation → Reconfigurar).
 
+## 📱 Painel "Jarvis" (dashboard `jarvis-renato`)
+- Visível **só para o Renato** (a view tem restrição de usuário). Na barra lateral do app HA: "Jarvis".
+- Mostra: resumo do bom-dia (`input_text.jarvis_bom_dia`), tempo, **Hoje** (`todo.hoje`, até 3 prioridades
+  com primeiro passo), próximos lembretes (`calendar.lembretes_jarvis`), jantar de hoje, Inbox, compras e
+  botão para falar com o Jarvis.
+- Atualizado todo dia pelo /bom-dia (rotina na nuvem). Criado em 2026-11-26.
+
 ## Listas e agenda no HA
+- `todo.hoje` — as 3 prioridades do dia (o /bom-dia renova toda manhã)
+- `calendar.lembretes_jarvis` — **qualquer evento aqui vira lembrete em camadas** no início do evento
 - `todo.inbox` — **Inbox do Jarvis** (captura por voz). Criada em 2026-11-25.
   - Voz: "anota …", "jarvis anota …", "joga no inbox …" → automação `automation.jarvis_anota_no_inbox_voz`
   - O agente "Jarvis" do HA também entende "anota …" (chama a lista de "Lista do Jarvis")
