@@ -19,6 +19,7 @@
 - [ ] Levar o carro no mecânico
 - [ ] Arrumar o banheiro da Catarina e passar Celanti
 - [ ] Juntar os documentos para o IR
+- [ ] Vacinas das crianças: mandar foto da carteirinha de vacina pro Jarvis conferir o que falta
 
 ## Algum dia / talvez
 - Palmeiras não tem mundial (anotado por voz)
