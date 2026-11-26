@@ -13,6 +13,8 @@
   comunicado chegou no Gmail até 2026-11-26 (conta ativada nesse dia). Se até 03/12 nada chegar de
   `no-reply@layers.education`: plano B = robô no AppDaemon do HA que entra no Layers todo dia com o login do
   Renato (guardado por ELE nos secrets do HA) e joga comunicados novos na notificação/`todo.inbox`. Renato NÃO quer nada manual.
+- [ ] (quando o Renato quiser) Ler os comunicados antigos da Catarina no Layers/Sophia: abrir id.layers.digital no
+  navegador do Claude no Dell, Renato faz o login, Jarvis lê e atualiza [[Escolas]] + lembretes.
 - [ ] (aguardando Renato) Voz nos lembretes: ele vai escolher outro equipamento. NÃO usar TV da sala nem caixa Bose.
 - [ ] Preencher [[Eu]] (10 minutos, pode ser aos poucos)
 - [ ] Trocar a fonte do Raspberry Pi (alerta de subtensão)
