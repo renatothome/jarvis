@@ -7,6 +7,8 @@
 <!-- - [ ] Pagar IPVA 📅 2026-12-10 -->
 - [ ] Ver o comunicado da dedetização do condomínio e preparar a casa 📅 2026-12-02
 - [ ] Pagar Prevent Senior 📅 2026-11-30
+- [ ] Gabriel: montar o plano de estudo da recuperação (Física, Química, Ciências, Artes) com as datas do ClipEscola 📅 2026-11-30
+- [ ] Pagar a fatura do Lumière (Escolaweb avisou "vence em 9 dias") 📅 2026-12-05
 
 ## Próximas (sem data)
 - [ ] Anunciar a cafeteira e o ar-condicionado para vender

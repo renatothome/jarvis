@@ -6,7 +6,8 @@
 - **Alimentação:** mesma regra da casa — ver [[Alimentação]]
 
 ## Lembrar
-- 
+- 2026-11-27: resultado do 3º trimestre — abaixo em **Física, Química, Ciências e Artes** → recuperação de 01 a 04/12.
+  Atenção à regra: média abaixo de 6,0 em **mais de 4** disciplinas = retido. Ele está com 4.
 
 ## Conversas
 - 

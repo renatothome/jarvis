@@ -21,7 +21,7 @@
 - **até 2026-12-11** — Arbos (Pedro): conferir autorização de saída, ficha médica e cadastro no Portal do Aluno ⏰ (09/12 9h)
 - **2026-12-17 (qui)** — Arbos (Pedro): encerramento da Ed. Infantil e do Integral + confraternização
 - **2026-11-27** — Lumière (Gabriel): divulgação dos resultados do 3º trimestre ⏰ (19h)
-- **2026-12-01 a 2026-12-04** — Lumière (Gabriel): Recuperação Trimestral (se ele precisar)
+- **2026-12-01 a 2026-12-04** — Lumière (Gabriel): **Recuperação Trimestral — ele vai fazer** em Física, Química, Ciências e Artes (notas do 3º tri abaixo, informado pelo Renato em 2026-11-27). ❓ Falta saber o dia de cada matéria (comunicado só no app ClipEscola)
 - **2026-12-08** — Lumière (Gabriel): resultados pós-recuperação
 - **2026-12-10 a 2026-12-15** — Lumière (Gabriel): Exames Finais (só para quem não atingir 18 pontos)
 - **2026-12-17** — Lumière (Gabriel): resultados finais / encerramento do 3º trimestre
