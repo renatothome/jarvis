@@ -1,7 +1,7 @@
 # Gabriel
 
 - **Relação:** filho(a) do Renato
-- **Escola:** Colégio Lumière — comunicados e datas em [[Escolas]]
+- **Escola:** Colégio Lumière, **8º ano B** (2026) — comunicados e datas em [[Escolas]]
 - **Busca na escola:** seg–sex 18h (lembrete às 17h40)
 - **Alimentação:** mesma regra da casa — ver [[Alimentação]]
 
