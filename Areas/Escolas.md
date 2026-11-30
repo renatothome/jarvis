@@ -19,6 +19,11 @@
 - **2026-12-04 (sex)** — Arbos (Pedro): ação das cartas para o Papai Noel — **não faltar** ⏰ (19h30 de 03/12)
 - **2026-12-05 (sáb)** — Arbos (Pedro): reunião das famílias da Ed. Infantil — **8h30** (K2A) ⏰ (19h30 de 04/12)
 - **até 2026-12-11** — Arbos (Pedro): conferir autorização de saída, ficha médica e cadastro no Portal do Aluno ⏰ (09/12 9h)
+- **2026-12-04 (sex)** — Dom Bosco (Catarina, Berçário): **encerramento** + amigo secreto de **livro infantil** da faixa etária (quem participa leva o livrinho) ⏰ (comprar 02/12 9h; levar 19h45 de 03/12)
+- **2026-12-08 (ter)** — Dom Bosco (Catarina): conselho de classe — **sem aula** (exceto Integral) ⏰ (19h30 de 07/12)
+- **2026-12-14 (seg)** — Dom Bosco (Catarina): plantão com a professora, 8h–11h ou 13h–16h ⏰ (7h30 do dia)
+- **2026-12-14 a 2027-01-12** — Dom Bosco: recesso do Integral (volta 13/01). Secretaria fechada 22/12 a 10/01.
+- **2027-01-27** — Dom Bosco: início do ano letivo 2027
 - **2026-12-17 (qui)** — Arbos (Pedro): encerramento da Ed. Infantil e do Integral + confraternização
 - **2026-11-27** — Lumière (Gabriel): divulgação dos resultados do 3º trimestre ⏰ (19h)
 - **2026-12-01 a 2026-12-04** — Lumière (Gabriel): **Recuperação Trimestral — ele vai fazer** em Física, Química, Ciências e Artes (notas do 3º tri abaixo, informado pelo Renato em 2026-11-27). Cronograma recebido em 2026-11-27 (01/12 = aulas de recuperação; 02–04/12 = provas, por ano/série; conteúdo = o mesmo da prova trimestral; **sem prova substitutiva**). **Precisa preencher o formulário até 01/12 às 15h** ⏰ (30/11 8h45 e 01/12 8h30). Gabriel = **8º B**. No 8º ano não existe Física nem Ciências no cronograma; as dele são **Química e Biologia**:
