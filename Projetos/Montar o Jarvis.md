@@ -9,9 +9,8 @@
 - [ ] Lembrete visual: luz do escritório muda de cor antes de compromissos
 
 ## Depois
-- [ ] Comunicados da Catarina (Layers) automáticos 📅 2026-12-03 — aviso por e-mail já vinha ligado e nenhum
-  comunicado chegou no Gmail até 2026-11-26 (conta ativada nesse dia). Se até 03/12 nada chegar de
-  `no-reply@layers.education`: plano B = robô no AppDaemon do HA que entra no Layers todo dia com o login do
+- [ ] (depois, quando o Renato quiser) Comunicados da Catarina (Layers) automáticos — **confirmado em 2026-11-30 que o
+  e-mail NÃO funciona** (comunicado de 27/11 não chegou no Gmail). Fazer o plano B = robô no AppDaemon do HA que entra no Layers todo dia com o login do
   Renato (guardado por ELE nos secrets do HA) e joga comunicados novos na notificação/`todo.inbox`. Renato NÃO quer nada manual.
 - [ ] (quando o Renato quiser) Ler os comunicados antigos da Catarina no Layers/Sophia: abrir id.layers.digital no
   navegador do Claude no Dell, Renato faz o login, Jarvis lê e atualiza [[Escolas]] + lembretes.
