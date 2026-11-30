@@ -31,9 +31,13 @@
   - 03/12 (qui) provas: Biologia 9h–10h30 · Química 10h30–12h15 ⏰ (02/12 19h)
   - ❓ Física: não aparece para o 8º ano (confirmar com a escola)
   - 🎨 Artes: **trabalho**, que a escola vai mandar pelo ClipEscola (ainda não chegou em 2026-11-27)
-- **2026-12-08** — Lumière (Gabriel): resultados pós-recuperação
-- **2026-12-10 a 2026-12-15** — Lumière (Gabriel): Exames Finais (só para quem não atingir 18 pontos)
-- **2026-12-17** — Lumière (Gabriel): resultados finais / encerramento do 3º trimestre
+> Calendário de fim de ano **alterado pela Circular nº 75 (30/11/2026)** — escala 5x2.
+- **2026-12-02** — Lumière: Destaques do ano
+- **2026-12-08** — Lumière (Gabriel): resultados pós-recuperação ⏰ (19h)
+- **2026-12-10 e 2026-12-11** — Lumière (Gabriel): **Exames Finais** (só para quem não atingir 18 pontos) — antes era 10 a 15/12
+- **2026-12-14** — Lumière: Conselho de Classe
+- **2026-12-15** — Lumière (Gabriel): **resultados finais** + último dia do Integral ⏰ (19h) — antes era 17/12
+- **2026-12-16** — Lumière: início do recesso escolar
 
 ## Regras importantes — Lumière
 - Não existe mais Reavaliação Anual.
