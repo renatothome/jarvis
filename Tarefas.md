@@ -6,6 +6,7 @@
 ## Com data
 <!-- - [ ] Pagar IPVA 📅 2026-12-10 -->
 - [ ] Ver o comunicado da dedetização do condomínio e preparar a casa 📅 2026-12-02
+- [ ] Pagar Prevent Senior 📅 2026-11-30
 
 ## Próximas (sem data)
 - [ ] Anunciar a cafeteira e o ar-condicionado para vender
@@ -15,5 +16,9 @@
 - [ ] Arrumar o LED da suíte que está piscando
 - [ ] Trocar o sensor de janela da suíte (está caindo)
 - [ ] Arrumar a internet da casa da mãe
+- [ ] Levar o carro no mecânico
+- [ ] Arrumar o banheiro da Catarina e passar Celanti
+- [ ] Juntar os documentos para o IR
 
 ## Algum dia / talvez
+- Palmeiras não tem mundial (anotado por voz)
