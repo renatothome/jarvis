@@ -42,8 +42,9 @@ Convenções:
 - Datas sempre absolutas (AAAA-MM-DD), nunca "amanhã" dentro das notas.
 
 ## Regras da casa (inegociáveis)
-- **Luz piscando / qualquer aviso físico dentro de casa só pode acontecer com a Luana FORA de casa**
-  (`person.luana_dias_lucente` diferente de `home`). Com ela em casa: só notificação no iPhone do Renato.
+- **Luz piscando só pode acontecer com a Luana FORA de casa** (`person.luana_dias_lucente` diferente de `home`).
+  Avisos de som/voz (ex.: Echo Show do escritório) valem **com ou sem a Luana em casa** (regra ajustada pelo Renato em 2026-12-01).
+  Obs.: o pisca-pisca está desligado desde 2026-12-01 (as luzes são relé).
 - Nunca envolver nem notificar a Luana ou outras pessoas nos lembretes do Renato.
 - Não usar TV da sala nem caixa Bose para avisos.
 

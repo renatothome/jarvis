@@ -14,7 +14,8 @@
 - Alguém me lembrar: ajuda.
 - Ideia para o Jarvis: lembrete em camadas — notificação + aviso falado + luz no cômodo onde há movimento,
   repetindo até eu confirmar.
-- 💡 Luz piscando como lembrete **só quando a Luana não estiver em casa**. Com ela em casa, só notificação.
+- 💡 Luz piscando como lembrete **só quando a Luana não estiver em casa**.
+- 🔊 Aviso falado na Echo Show do escritório: **sempre**, com ou sem a Luana em casa (2026-12-01).
 - 🔌 Pisca-pisca de luz **desligado** em 2026-12-01: estragou o módulo da cozinha. Futuro: só lâmpada colorida que muda de cor.
 - ❌ **Não envolver a Luana** nos lembretes (nada de notificar outras pessoas). Decidido em 2026-11-25.
 

@@ -57,6 +57,8 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
      (Sonoff/Tasmota) e o pisca-pisca estragou o Sonoff Mini da cozinha (trocado em 2026-11-30).
      Não piscar luz de relé. Aviso visual no futuro: só lâmpada/fita colorida inteligente que **muda de cor**
      (sem clicar relé), e só com a Luana FORA de casa.
+  2b. 🔊 **Echo Show 8 do escritório** (Alexa Media Player, instalado em 2026-12-01; falta o Renato reiniciar o HA
+     e entrar na conta Amazon): comunicado com som + texto na tela. Vale **com ou sem a Luana em casa**.
   3. Repete até ele tocar em "OK, vi" ou acabar as repetições
   - 🔇 Sem voz por enquanto. **Não usar TV da sala nem caixa Bose para avisos** (decisão do Renato, 2026-11-25).
     Ele vai comprar/definir outro equipamento para voz depois.
