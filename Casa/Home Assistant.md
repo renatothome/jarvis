@@ -79,6 +79,7 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
   apaga `light.todas_as_luzes`, desliga os ares ligados, a TV da sala (`media_player.tv_sala_apps`) e para toda música tocando.
   Depois fala na Echo Show quais janelas estão abertas (Catarina, suíte, porta da varanda) e, se tiver alguma, manda push no iPhone.
   **Segurança:** se a Luana estiver em casa, desliga só o escritório (não apaga a casa de quem ficou).
+  A fala espera **3 s** (pedido do Renato) e vai como comunicado (announce) — sem a espera a Echo descartava a fala. Testado ✅ 2026-12-01.
 - `automation.jarvis_lembrete_buscar_as_criancas_17h40` — seg–sex 17h40 → chama o lembrete em camadas
   ("🚗 Buscar as crianças", 3 repetições a cada 5 min)
 
