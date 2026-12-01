@@ -7,6 +7,7 @@
 - [ ] Pagar Conta da TIM 📅 2026-12-01
 - [ ] Exame da Marly — hoje às 9h30 (confirmar o que precisa ser feito) 📅 2026-12-01
 <!-- - [ ] Pagar IPVA 📅 2026-12-10 -->
+- [ ] Cancelar o Spotify Premium antes de cobrar (3 meses grátis desde 2026-12-01) ⏰ 📅 2027-02-24
 - [ ] Ver o comunicado da dedetização do condomínio e preparar a casa 📅 2026-12-02
 - [x] Pagar Prevent Senior 📅 2026-11-30
 - [x] Gabriel: preencher o formulário da recuperação (link no lembrete do HA / [[Escolas]]) 📅 2026-12-01
