@@ -6,7 +6,8 @@
 - **Prazo:** sem pressa — uma fase por vez
 
 ## Próximo passo (só um)
-- [ ] Lembrete visual: luz do escritório muda de cor antes de compromissos
+- [ ] Lembrete visual: comprar UMA lâmpada/fita colorida Zigbee para o escritório que muda de cor no lembrete
+  (as luzes atuais são relé — pisca-pisca desligado em 2026-12-01 porque estragou o Sonoff da cozinha)
 
 ## Depois
 - [ ] (depois, quando o Renato quiser) Comunicados da Catarina (Layers) automáticos — **confirmado em 2026-11-30 que o

@@ -20,7 +20,7 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
 |---|---|---|
 | Notificação iPhone | ação `notify.mobile_app_iphone_de_renato` (urgente: `interruption-level: time-sensitive`) | Lembretes, briefing |
 | Tablet da parede | `notify.sm_x200` (Fully Kiosk) | Avisos para a casa |
-| Luz do escritório | `light.escritorio_luz_do_escritorio`, `light.escritorio_led_do_escritorio` | Lembrete visual / modo foco |
+| Luz do escritório | `light.escritorio_luz_do_escritorio`, `light.escritorio_led_do_escritorio` | ⚠️ São relé: **não piscar** (2026-12-01) |
 | Voz | Assist / agente `conversation.claude_conversation` ("Jarvis") | Conversa |
 
 ## Agente de voz "Jarvis" (conversation.claude_conversation)
@@ -53,8 +53,10 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
 - `script.jarvis_lembrete_em_camadas` — **lembrete em camadas** (usar para tudo que é importante):
   campos `titulo`, `mensagem`, `id` (curto, sem espaço), `repeticoes` (padrão 3), `intervalo_min` (padrão 5).
   1. Notificação urgente no iPhone com botão "OK, vi ✅" (a nova substitui a anterior pela tag)
-  2. Se **Renato em casa E Luana FORA de casa**: luz piscando nos cômodos com movimento nos últimos 15 min
-     (regra do Renato, 2026-11-25 — com a Luana em casa, nada pisca; testado)
+  2. ~~Luz piscando~~ **DESLIGADO em 2026-12-01** (decisão do Renato): todas as luzes da casa são relé on/off
+     (Sonoff/Tasmota) e o pisca-pisca estragou o Sonoff Mini da cozinha (trocado em 2026-11-30).
+     Não piscar luz de relé. Aviso visual no futuro: só lâmpada/fita colorida inteligente que **muda de cor**
+     (sem clicar relé), e só com a Luana FORA de casa.
   3. Repete até ele tocar em "OK, vi" ou acabar as repetições
   - 🔇 Sem voz por enquanto. **Não usar TV da sala nem caixa Bose para avisos** (decisão do Renato, 2026-11-25).
     Ele vai comprar/definir outro equipamento para voz depois.
