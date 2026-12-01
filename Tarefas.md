@@ -4,10 +4,12 @@
 > Todo dia o Jarvis escolhe no máximo 3 daqui e coloca na nota do dia.
 
 ## Com data
+- [ ] Pagar Conta da TIM 📅 2026-12-01
+- [ ] Exame da Marly — hoje às 9h30 (confirmar o que precisa ser feito) 📅 2026-12-01
 <!-- - [ ] Pagar IPVA 📅 2026-12-10 -->
 - [ ] Ver o comunicado da dedetização do condomínio e preparar a casa 📅 2026-12-02
-- [ ] Pagar Prevent Senior 📅 2026-11-30
-- [ ] Gabriel: preencher o formulário da recuperação (link no lembrete do HA / [[Escolas]]) 📅 2026-12-01
+- [x] Pagar Prevent Senior 📅 2026-11-30
+- [x] Gabriel: preencher o formulário da recuperação (link no lembrete do HA / [[Escolas]]) 📅 2026-12-01
 - [ ] Gabriel: estudar Química e Biologia com ele (provas 03/12) — 20 min por dia 📅 2026-11-30
 - [ ] Gabriel: trabalho de Artes — ficar de olho no ClipEscola
 - [ ] Pagar a fatura do Lumière (Escolaweb avisou "vence em 9 dias") 📅 2026-12-05
@@ -17,7 +19,7 @@
 - [ ] Montar o escritório
 - [ ] Montar o depósito com as prateleiras
 - [ ] Trocar o varal de lugar: tirar do escritório e levar para a área de serviço
-- [ ] Arrumar o LED da suíte que está piscando
+- [ ] Arrumar o LED da suíte que está piscando (inclui o LED da penteadeira da suíte do casal)
 - [ ] Trocar o sensor de janela da suíte (está caindo)
 - [ ] Arrumar a internet da casa da mãe
 - [ ] Levar o carro no mecânico
