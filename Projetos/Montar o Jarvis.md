@@ -15,7 +15,7 @@
   Renato (guardado por ELE nos secrets do HA) e joga comunicados novos na notificação/`todo.inbox`. Renato NÃO quer nada manual.
 - [ ] (quando o Renato quiser) Ler os comunicados antigos da Catarina no Layers/Sophia: abrir id.layers.digital no
   navegador do Claude no Dell, Renato faz o login, Jarvis lê e atualiza [[Escolas]] + lembretes.
-- [ ] (aguardando Renato) Voz nos lembretes: ele vai escolher outro equipamento. NÃO usar TV da sala nem caixa Bose.
+- [x] Voz nos lembretes: **Echo Show 8 no escritório** via Alexa Media Player — testado e funcionando em 2026-12-01 ✅
 - [ ] Preencher [[Eu]] (10 minutos, pode ser aos poucos)
 - [ ] Trocar a fonte do Raspberry Pi (alerta de subtensão)
 - [ ] (pausado) Agenda corporativa Outlook: conector M365 bloqueado pelo TI e publicação de calendário desativada. Se voltar: testar Power Automate, Atalho do iPhone ou mandar print da agenda no /bom-dia
