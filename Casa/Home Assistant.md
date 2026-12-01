@@ -42,7 +42,7 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
 - Aba **Câmeras**: as 8 câmeras Intelbras (Varanda, Sala, Cozinha, Escritório, quartos, Suíte, Closet).
 - Aba **Meu dia**: resumo do bom-dia, tempo, `todo.hoje`, lembretes, compras e Inbox.
 - Na Echo Show 8: "Alexa, abrir Silk" → endereço do HA + `/echo-show/cameras` → login do Renato → favoritar.
-  Endereço: o do Nabu Casa (HTTPS, funciona melhor no Silk) ou o local `http://192.168.1.237:8123`.
+  Endereço que funcionou (testado 2026-12-01): o local `192.168.1.237:8123/echo-show/cameras` (salvo nos favoritos do Silk).
 - Câmeras por voz na Alexa não funcionam via HA ("live view not supported"); por isso o caminho é o Silk.
 
 ## Listas e agenda no HA
