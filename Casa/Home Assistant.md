@@ -38,6 +38,13 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
   botão para falar com o Jarvis.
 - Atualizado todo dia pelo /bom-dia (rotina na nuvem). Criado em 2026-11-26.
 
+## 🖥️ Painel "Echo Show" (dashboard `echo-show`, só o Renato vê) — criado em 2026-12-01
+- Aba **Câmeras**: as 8 câmeras Intelbras (Varanda, Sala, Cozinha, Escritório, quartos, Suíte, Closet).
+- Aba **Meu dia**: resumo do bom-dia, tempo, `todo.hoje`, lembretes, compras e Inbox.
+- Na Echo Show 8: "Alexa, abrir Silk" → endereço do HA + `/echo-show/cameras` → login do Renato → favoritar.
+  Endereço: o do Nabu Casa (HTTPS, funciona melhor no Silk) ou o local `http://192.168.1.237:8123`.
+- Câmeras por voz na Alexa não funcionam via HA ("live view not supported"); por isso o caminho é o Silk.
+
 ## Listas e agenda no HA
 - `todo.hoje` — as 3 prioridades do dia (o /bom-dia renova toda manhã)
 - `calendar.lembretes_jarvis` — **qualquer evento aqui vira lembrete em camadas** no início do evento
