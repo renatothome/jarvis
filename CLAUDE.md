@@ -55,8 +55,11 @@ Convenções:
   `data: {push: {interruption-level: time-sensitive}}`).
 - **Gmail / Google Drive**: ler para o briefing; **nunca enviar e-mail sem confirmação**.
 - **Git**: o vault é versionado. Ao terminar uma sessão com mudanças, faça commit com
-  mensagem curta em português (ex.: `diario: 2026-11-26`). Push só se o Renato pedir
-  ou se o plugin Obsidian Git não estiver cuidando disso.
+  mensagem curta em português (ex.: `diario: 2026-11-26`). **Logo depois, sempre sincronize sozinho**
+  (decisão do Renato, 2026-12-01 — ele não quer depender de fazer isso):
+  `git -C E:\Jarvis pull --rebase origin main` e depois `git -C E:\Jarvis push origin main`.
+  Se o push for bloqueado por permissão, avise em uma linha (a regra de permissão fica em
+  `.claude/settings.local.json`, que só o Renato edita).
 
 ## Skills disponíveis
 - `/bom-dia` — briefing da manhã e nota do dia
