@@ -39,7 +39,9 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
 - Atualizado todo dia pelo /bom-dia (rotina na nuvem). Criado em 2026-11-26.
 
 ## 🖥️ Painel "Echo Show" (dashboard `echo-show`, só o Renato vê) — criado em 2026-12-01
-- Aba **Câmeras**: as 8 câmeras Intelbras (Varanda, Sala, Cozinha, Escritório, quartos, Suíte, Closet).
+- Aba **Áreas comuns** (Varanda, Sala, Cozinha, Escritório) e aba **Quartos** (Catarina, Meninos, Suíte, Closet).
+  Divididas em 4+4 em 2026-12-01 porque 8 câmeras de uma vez ficou lento na Echo Show.
+  Câmeras em modo imagem (atualiza a cada ~10 s); tocar numa câmera abre o vídeo ao vivo.
 - Aba **Meu dia**: resumo do bom-dia, tempo, `todo.hoje`, lembretes, compras e Inbox.
 - Na Echo Show 8: "Alexa, abrir Silk" → endereço do HA + `/echo-show/cameras` → login do Renato → favoritar.
   Endereço que funcionou (testado 2026-12-01): o local `192.168.1.237:8123/echo-show/cameras` (salvo nos favoritos do Silk).
