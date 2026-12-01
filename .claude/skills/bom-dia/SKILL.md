@@ -48,7 +48,7 @@ Objetivo: em **2 minutos de leitura**, o Renato sabe o que importa hoje e por on
    para o iPhone: ação `notify.mobile_app_iphone_de_renato`, `title: "Bom dia ☀️"`, `message:` o resumo.
    (Agendado na nuvem: rotina "Jarvis — Bom dia (seg-sex 08:15)" em claude.ai/code/routines —
    roda sem PC ligado e dá push direto na `main`. A tarefa local no Dell G15 está pausada.)
-   **Também na Echo Show do escritório** (mesmo momento): ação `notify.alexa_media_echo_show` com
+   **Também na Echo Show do escritório** (mesmo momento): ação `notify.alexa_media_escritorio_echo_show` com
    `title: "Bom dia, Renato"`, `data: {type: announce}` e `message:` uma versão **falada e curta** (até ~400
    caracteres, **sem emojis**, frases corridas): clima em 1 frase, próximo compromisso com horário, as até 3
    prioridades e só o primeiro passo da nº 1. Ex.: "Bom dia, Renato. Hoje está chuvoso, 24 graus. Às 18h você

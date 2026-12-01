@@ -66,13 +66,19 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
      (Sonoff/Tasmota) e o pisca-pisca estragou o Sonoff Mini da cozinha (trocado em 2026-11-30).
      Não piscar luz de relé. Aviso visual no futuro: só lâmpada/fita colorida inteligente que **muda de cor**
      (sem clicar relé), e só com a Luana FORA de casa.
-  2b. 🔊 **Echo Show 8 do escritório** — ação `notify.alexa_media_echo_show` com `data: {type: announce}`
+  2b. 🔊 **Echo Show 8 do escritório** — ação `notify.alexa_media_escritorio_echo_show` com `data: {type: announce}`
      (Alexa Media Player, ligado em 2026-12-01): comunicado com som + voz + texto na tela, emojis removidos do texto.
      Vale **com ou sem a Luana em casa**. Se falhar, o lembrete segue (continue_on_error).
      ⚠️ Usar **só a Echo Show**. Nunca as Echos da Marli (`echo_dot_marli`) ou do Gabriel (`echo_dot_gabriel`).
   3. Repete até ele tocar em "OK, vi" ou acabar as repetições
   - 🔇 Sem voz por enquanto. **Não usar TV da sala nem caixa Bose para avisos** (decisão do Renato, 2026-11-25).
     Ele vai comprar/definir outro equipamento para voz depois.
+  - ⚠️ 2026-12-01: o serviço da Echo mudou de nome (`notify.alexa_media_echo_show` → `notify.alexa_media_escritorio_echo_show`,
+    porque a Echo foi para a área Escritório). Corrigido no script e no /bom-dia. Se a voz parar de novo, conferir o nome.
+- `script.jarvis_estou_saindo` ("Estou saindo", exposto à Alexa como cena) — rotina da Alexa **"Alexa, estou saindo"** (2026-12-01):
+  apaga `light.todas_as_luzes`, desliga os ares ligados, a TV da sala (`media_player.tv_sala_apps`) e para toda música tocando.
+  Depois fala na Echo Show quais janelas estão abertas (Catarina, suíte, porta da varanda) e, se tiver alguma, manda push no iPhone.
+  **Segurança:** se a Luana estiver em casa, desliga só o escritório (não apaga a casa de quem ficou).
 - `automation.jarvis_lembrete_buscar_as_criancas_17h40` — seg–sex 17h40 → chama o lembrete em camadas
   ("🚗 Buscar as crianças", 3 repetições a cada 5 min)
 
