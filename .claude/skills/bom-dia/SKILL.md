@@ -56,7 +56,7 @@ Objetivo: em **2 minutos de leitura**, o Renato sabe o que importa hoje e por on
    Vale com ou sem a Luana em casa. Nunca use as outras Echos (Marli, Gabriel).
    No chat interativo, só notifique (iPhone ou Echo) se ele pedir.
 9. **Contas vencendo (execução agendada e interativa):** para cada evento da agenda "Contas Renato"
-   que vence **hoje ou amanhã** e ainda não tem "PAGO" no título, dispare o lembrete em camadas do
+   que vence **hoje ou amanhã** e ainda não tem "PAGO" nem "débito automático" no título/descrição, dispare o lembrete em camadas do
    Home Assistant (uma chamada por conta):
    - ação `script.jarvis_lembrete_em_camadas` com
      `titulo: "💸 Pagar <nome da conta>"`,
