@@ -5,7 +5,7 @@
 
 ## Com data
 - [ ] Pagar Conta da TIM 📅 2026-12-01
-- [ ] Exame da Marly — hoje às 9h30 (confirmar o que precisa ser feito) 📅 2026-12-01
+- [ ] Exame da Marli — hoje às 9h30 (confirmar o que precisa ser feito) 📅 2026-12-01
 <!-- - [ ] Pagar IPVA 📅 2026-12-10 -->
 - [ ] Cancelar o Spotify Premium **pelo app da Vivo** antes de cobrar na fatura (benefício Vivo, 3 meses grátis desde 2026-12-01) ⏰ 📅 2027-02-24
 - [ ] Ver o comunicado da dedetização do condomínio e preparar a casa 📅 2026-12-02

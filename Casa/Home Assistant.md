@@ -81,7 +81,8 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
   **Segurança:** se a Luana estiver em casa, desliga só o escritório (não apaga a casa de quem ficou).
   A fala espera **3 s** (pedido do Renato) e vai como comunicado (announce) — sem a espera a Echo descartava a fala. Testado ✅ 2026-12-01.
 - `script.jarvis_vou_trabalhar` ("Vou trabalhar", exposto à Alexa) — rotina **"Alexa, vou trabalhar"** (2026-12-01):
-  liga a tomada do notebook (`switch.t14`, Escritório) e, 3 s depois, fala na Echo Show o resumo do bom-dia de hoje
+  liga a tomada do **notebook do trabalho** (`switch.t14`, Escritório — o Renato chama de "notebook do trabalho"),
+  acende as luzes do escritório e, 3 s depois, fala na Echo Show o resumo do bom-dia de hoje
   (`input_text.jarvis_bom_dia`, sem emojis). Se o bom-dia ainda não chegou, avisa.
   ⚠️ A tomada só liga a energia: o T14 só liga sozinho se a BIOS tiver "ligar ao conectar na energia".
 - `automation.jarvis_lembrete_buscar_as_criancas_17h40` — seg–sex 17h40 → chama o lembrete em camadas
