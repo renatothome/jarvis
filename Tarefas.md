@@ -27,6 +27,7 @@
 - [ ] Arrumar o banheiro da Catarina e passar Celanti
 - [ ] Juntar os documentos para o IR
 - [ ] Vacinas das crianças: mandar foto da carteirinha de vacina pro Jarvis conferir o que falta
+- [ ] Testar o Axis point que está sobrando e anunciar para vender
 
 ## Algum dia / talvez
 - Palmeiras não tem mundial (anotado por voz)
