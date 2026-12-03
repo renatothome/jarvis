@@ -12,7 +12,8 @@
 - [x] Pagar Prevent Senior 📅 2026-11-30
 - [x] Gabriel: preencher o formulário da recuperação (link no lembrete do HA / [[Escolas]]) 📅 2026-12-01
 - [ ] Gabriel: estudar Química e Biologia com ele (provas 03/12) — 20 min por dia 📅 2026-11-30
-- [ ] Gabriel: trabalho de Artes — ficar de olho no ClipEscola
+- [ ] Gabriel: trabalho de Artes — máscara 3D + memorial, entrega 2026-12-04 até 13h 📅 2026-12-04
+- [ ] Comprar o livrinho do amigo secreto da Catarina (entrega 2026-12-04) 📅 2026-12-04
 - [ ] Pagar a fatura do Lumière (Escolaweb avisou "vence em 9 dias") 📅 2026-12-05
 
 ## Próximas (sem data)
