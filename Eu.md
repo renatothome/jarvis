@@ -29,7 +29,7 @@
 - Acordo: 06:00–06:30 (dias úteis). Não costumo pegar o celular logo cedo.
 - Primeira tela do dia: celular em algum momento da manhã, ou ~08:30 quando sento no T14 no escritório
 - Computadores: Dell G15 (onde o Jarvis/Claude roda, só ligo quando preciso) e T14 (trabalho)
-- Trabalho: 
+- Trabalho: gerente de projetos SAP; histórico em BI — forte em dados e dashboards no Power BI
 - Melhor horário de foco: manhã cedo → colocar a tarefa mais difícil (ex.: finanças) no começo do dia
 - Durmo: 
 - Seg–sex 18h: buscar as crianças na escola (lembrete automático às 17h40)
