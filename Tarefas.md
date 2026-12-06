@@ -16,6 +16,7 @@
 - [x] Comprar o livrinho do amigo secreto da Catarina (entrega 2026-12-04) 📅 2026-12-04
 - [ ] Enviar o Echo Dot pelos Correios (etiqueta OLX pronta, frete pago) 📅 2026-12-04
 - [ ] Pagar a fatura do Lumière (Escolaweb avisou "vence em 9 dias") 📅 2026-12-05
+- [ ] Viagem do Beto Carrero: ligar no Solar Pedra da Ilha, (47) 3261-8100. Confirmar o berço do bebê e até quando vale a Cyber Week. Depois reservar o hotel e comprar as passagens. Ver [[2027-01 Aniversario Pedro]] 📅 2026-12-07
 
 ## Próximas (sem data)
 - [ ] Anunciar a cafeteira e o ar-condicionado para vender

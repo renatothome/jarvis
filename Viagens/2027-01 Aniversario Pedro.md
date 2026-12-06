@@ -68,5 +68,20 @@ Preços por noite para 2 pessoas, de 04 a 09/01. Para 5 pessoas ainda falta cota
 ## Total Beto Carrero (estimativa)
 Voo R$ 4.996 + Solar Luxo R$ 10.713 + ingressos para 2 dias (~R$ 1.500 a 3.000) + malas (~R$ 460) ≈ **R$ 17,7 mil a 19,2 mil**.
 
-## Próximo passo
-- [ ] Escolher entre Tauá (carro) e Foz/Floripa (voo) e pedir cotação direta para 5 pessoas
+## ✅ Decisão (2026-12-06): Beto Carrero
+O Renato e a esposa escolheram o Beto Carrero, com hospedagem no Solar Pedra da Ilha (quarto Luxo).
+
+### Voos conferidos no site da LATAM (2026-12-06), tarifa Light, com taxas
+- Ida em 2027-01-04 (seg): LA GRU 17:45 → NVT 18:50, voo direto. **R$ 628,45 por adulto**. O site avisou "últimos assentos com este preço".
+- Volta em 2027-01-09 (sáb): NVT 10:15 → GRU 11:30, voo direto. **R$ 643,26 por adulto**.
+  - Outras voltas: 05:00 (R$ 620), 11:00 (R$ 643) e 14:15 (R$ 1.151).
+- 3 adultos: R$ 3.815. O total para os 5 deve ficar perto de **R$ 5 mil**, mas o site não mostrou esse valor.
+- Tarifa Standard, com mala de 23 kg: +R$ 79 na ida e +R$ 76 na volta, por pessoa.
+
+## Próximos passos
+- [ ] Ligar para o Solar Pedra da Ilha e confirmar duas coisas: o berço para o bebê (5º hóspede) e até quando vale a Cyber Week. Telefone (47) 3261-8100. 📅 2026-12-07
+  - Primeiro passo (2 min): salvar o número no celular.
+- [ ] Reservar o Solar (Luxo, 04 a 09/01, no Pix sai R$ 10.177,65)
+- [ ] Comprar as passagens na LATAM: ida 17:45 e volta 10:15. O preço pode subir.
+  - Primeiro passo: abrir o app da LATAM e buscar GRU→NVT de 04 a 09/01 para 3 adultos, 1 criança e 1 bebê.
+- [ ] Comprar os ingressos do Beto Carrero (passaporte de 2 dias). O bebê não paga.
