@@ -91,9 +91,10 @@ O Renato e a esposa escolheram o Beto Carrero, com hospedagem no Solar Pedra da 
 - Deixei o checkout do site oficial aberto no Chrome, com total de R$ 10.177,65. Falta preencher os dados do hóspede e pagar.
 
 ## Próximos passos
-- [ ] Ligar para o Solar Pedra da Ilha e confirmar duas coisas: o berço para o bebê (5º hóspede) e até quando vale a Cyber Week. Telefone (47) 3261-8100. 📅 2026-12-07
+- [x] Passagens LATAM compradas: ida 04/01 às 17:45 e volta 09/01 às 10:15 ✅ 2026-12-06
+- [x] Hotel Solar Pedra da Ilha reservado ✅ 2026-12-06
+- [ ] Avisar o Solar que vai um bebê de 1 ano e pedir berço no quarto. Telefone (47) 3261-8100 ou reservas@pedradailha.com.br 📅 2026-12-07
   - Primeiro passo (2 min): salvar o número no celular.
-- [ ] Reservar o Solar (Luxo, 04 a 09/01, no Pix sai R$ 10.177,65)
-- [ ] Comprar as passagens na LATAM: ida 17:45 e volta 10:15. O preço pode subir.
-  - Primeiro passo: abrir o app da LATAM e buscar GRU→NVT de 04 a 09/01 para 3 adultos, 1 criança e 1 bebê.
 - [ ] Comprar os ingressos do Beto Carrero (passaporte de 2 dias). O bebê não paga.
+  - Primeiro passo: abrir o site do Beto Carrero e ver o preço para 05/01 e 06/01.
+- [ ] Marcar os assentos da LATAM (a partir de R$ 167 cada) ou deixar gratuito no check-in. As crianças ficam ao lado de um adulto.
