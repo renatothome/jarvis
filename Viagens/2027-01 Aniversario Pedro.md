@@ -28,5 +28,27 @@ Preços abaixo = total para os 5, ida e volta, com taxas (tarifa mais básica, s
 - Mabu Thermas Grand Resort (Foz): R$ 14.605 total (cotação para 4 pessoas).
 - Sem preço online: Club Med Lake Paradise (bloqueio de cookies), La Torre (Porto Seguro), Mavsa, Vila Galé Marés, Bourbon Atibaia.
 
+## Teto: R$ 20.000 no total (decisão do Renato, 2026-12-06)
+Fora do teto: Costão do Santinho (Floripa) e Iberostar Praia do Forte.
+
+## Tauá Atibaia — cotação no site oficial (2026-12-06)
+- Link: https://cart.tauaresorts.com.br/?hotel=2&adults=3&children_ages=2,1&checkin=2027-01-04&checkout=2027-01-09
+- Lá o filho de 13 anos conta como adulto. Até 2 crianças de 0 a 12 anos não pagam.
+- Quarto Superior com Vista Piscina (até 5 pessoas): R$ 3.698,20/noite → **R$ 18.924,71 total** (já com taxas). **R$ 17.981,67 no Pix** (5% de desconto).
+- Inclui **pensão completa**: refeições com água, refri e suco. Bebida alcoólica é cobrada à parte.
+- Estacionamento: R$ 45 por dia.
+- Cancelamento: multa de 35% mesmo cancelando com mais de 60 dias. Entre 59 e 15 dias, 50%. Com menos de 15 dias, 100%.
+- Piscinas fechadas para manutenção: Aquapark indoor às quintas. Ilha Tauá às segundas, na alta temporada. Piscina térmica às terças.
+- Entrar em 03/01 e sair em 08/01 dá R$ 3.653/noite, quase o mesmo preço.
+- O cupom BENVINDO10 (10% na 1ª reserva) não aparece pelo link. Testar no pagamento.
+
+## Beto Carrero — hotéis em frente ao parque (outro lado da Rod. Beto Carrero World)
+Preços por noite para 2 pessoas, de 04 a 09/01. Para 5 pessoas ainda falta cotar.
+- Liwe Hotels (4,8, 4 estrelas, "em frente ao Beto Carrero"): R$ 1.529 no site oficial
+- Hotel Mirante do Parque (3,4): na frente do parque, sem preço
+- Villarejo Parque Hotel (4,5), a 490 m: R$ 587
+- Hotel Recanto dos Dinossauros (4,7, hotel temático de dinossauros), a 600 a 750 m: R$ 660 a 864
+- Hotel Brasil (4,4), ao lado do parque: R$ 747
+
 ## Próximo passo
 - [ ] Escolher entre Tauá (carro) e Foz/Floripa (voo) e pedir cotação direta para 5 pessoas
