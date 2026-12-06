@@ -50,5 +50,23 @@ Preços por noite para 2 pessoas, de 04 a 09/01. Para 5 pessoas ainda falta cota
 - Hotel Recanto dos Dinossauros (4,7, hotel temático de dinossauros), a 600 a 750 m: R$ 660 a 864
 - Hotel Brasil (4,4), ao lado do parque: R$ 747
 
+## Solar Pedra da Ilha (WAM Hotéis) — hotel onde o Renato já ficou
+- Rua Goiás 669, Penha. Fica em frente ao Beto Carrero, do outro lado da rodovia. Motor de reservas: reservas.solarpedradailha.com.br
+- Cotação no site oficial em 2026-12-06, para 04 a 09/01, 2 adultos + crianças de 13 e 2 anos. Promoção Cyber Week com 20% OFF, tarifa **não reembolsável**, **meia pensão** (café da manhã e jantar):
+  - Quarto Luxo (23,9 m², tem berço): **R$ 10.713,31 no cartão / R$ 10.177,65 no Pix**
+  - Suíte (48,7 m², só 1 disponível): R$ 14.998,66 no cartão / R$ 14.249,73 no Pix
+- O motor aceita no máximo 4 pessoas por quarto. **Ligar e confirmar se o bebê pode ficar no berço como 5º hóspede**: (47) 3261-8100 ou reservas@pedradailha.com.br
+
+## Liwe Hotels (em frente ao parque) — omnibees
+- Para 5 pessoas o site exige 2 quartos: Luxo Família + Luxo Adaptado, total de R$ 13.266 **mais impostos**. Inclui só café da manhã e não é reembolsável.
+
+## Ingressos do Beto Carrero
+- Entrada grátis só até 1 ano e 11 meses: o bebê não paga, o Pedro paga.
+- Passaporte infantil (2 a 4 anos): R$ 139,90 em dez/2026.
+- Passaporte adulto de 1 dia: entre R$ 107 e R$ 460, conforme a data. O preço de jan/2027 ainda não foi confirmado.
+
+## Total Beto Carrero (estimativa)
+Voo R$ 4.996 + Solar Luxo R$ 10.713 + ingressos para 2 dias (~R$ 1.500 a 3.000) + malas (~R$ 460) ≈ **R$ 17,7 mil a 19,2 mil**.
+
 ## Próximo passo
 - [ ] Escolher entre Tauá (carro) e Foz/Floripa (voo) e pedir cotação direta para 5 pessoas
