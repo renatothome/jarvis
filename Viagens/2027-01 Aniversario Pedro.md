@@ -96,7 +96,8 @@ O Renato e a esposa escolheram o Beto Carrero, com hospedagem no Solar Pedra da 
 - Meia-entrada de 2 dias: R$ 274,50. Exige comprovante, por exemplo carteirinha de estudante.
 - **Aniversariante:** 1 dia grátis na semana do aniversário, com 3 pagantes no mesmo carrinho. Na catraca, o grupo passa junto e apresenta a certidão de nascimento original. Para o Pedro **não compensa**: 1 dia grátis + 1 dia infantil (R$ 167,90) sai mais caro que o infantil de 2 dias (R$ 159,90).
 - Carrinho montado com primeiro dia em 2027-01-05: 2 passaportes de adulto de 2 dias + 1 infantil de 2 dias = R$ 879,70. Falta o passaporte do filho de 13 anos: inteira (R$ 359,90) ou meia (R$ 274,50).
-- Total com 13 anos na inteira: **R$ 1.239,60**. Com meia: R$ 1.154,20.
+- A meia-entrada de 2 dias deu "Produto não disponível para esta data" no site. Ficou a inteira para o de 13 anos.
+- **Carrinho final:** 3 passaportes de 2 dias + 1 infantil de 2 dias = R$ 1.239,60. **Cupom MDESTINOS10** (Melhores Destinos) dá 10% e foi aplicado: **total de R$ 1.115,64**, em até 10x sem juros. Falta fechar o pedido e pagar.
 
 ## Próximos passos
 - [x] Passagens LATAM compradas: ida 04/01 às 17:45 e volta 09/01 às 10:15 ✅ 2026-12-06
