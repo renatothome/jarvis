@@ -90,6 +90,14 @@ O Renato e a esposa escolheram o Beto Carrero, com hospedagem no Solar Pedra da 
 - Cupons: não achei nenhum válido para o Solar. O PPHOTEIS10 da Hoteis.com venceu em 2026-12-01. O HOTEISPP6 talvez ainda valha, mas não serve na tarifa "De Luxe".
 - Deixei o checkout do site oficial aberto no Chrome, com total de R$ 10.177,65. Falta preencher os dados do hóspede e pagar.
 
+## Ingressos do Beto Carrero — site oficial (www2.betocarrero.com.br), 2026-12-06
+- Passaporte de 2 dias: **R$ 359,90**. O preço é igual em todos os dias de janeiro. O 2º dia pode ser usado em até 7 dias depois do primeiro.
+- Infantil de 2 dias (2 a 4 anos): **R$ 159,90**. Bebê até 1 ano e 11 meses: grátis, levando a certidão de nascimento original.
+- Meia-entrada de 2 dias: R$ 274,50. Exige comprovante, por exemplo carteirinha de estudante.
+- **Aniversariante:** 1 dia grátis na semana do aniversário, com 3 pagantes no mesmo carrinho. Na catraca, o grupo passa junto e apresenta a certidão de nascimento original. Para o Pedro **não compensa**: 1 dia grátis + 1 dia infantil (R$ 167,90) sai mais caro que o infantil de 2 dias (R$ 159,90).
+- Carrinho montado com primeiro dia em 2027-01-05: 2 passaportes de adulto de 2 dias + 1 infantil de 2 dias = R$ 879,70. Falta o passaporte do filho de 13 anos: inteira (R$ 359,90) ou meia (R$ 274,50).
+- Total com 13 anos na inteira: **R$ 1.239,60**. Com meia: R$ 1.154,20.
+
 ## Próximos passos
 - [x] Passagens LATAM compradas: ida 04/01 às 17:45 e volta 09/01 às 10:15 ✅ 2026-12-06
 - [x] Hotel Solar Pedra da Ilha reservado ✅ 2026-12-06
