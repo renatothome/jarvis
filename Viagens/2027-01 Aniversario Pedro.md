@@ -78,6 +78,18 @@ O Renato e a esposa escolheram o Beto Carrero, com hospedagem no Solar Pedra da 
 - 3 adultos: R$ 3.815. O total para os 5 deve ficar perto de **R$ 5 mil**, mas o site não mostrou esse valor.
 - Tarifa Standard, com mala de 23 kg: +R$ 79 na ida e +R$ 76 na volta, por pessoa.
 
+### Hotel: comparação de plataformas (2026-12-06), Solar quarto Luxo, 04 a 09/01, 2 adultos + crianças de 13 e 2 anos
+| Plataforma | Total | Condições |
+|---|---|---|
+| **Site oficial** (reservas.solarpedradailha.com.br) | **R$ 10.177,65 no Pix** / R$ 10.713 no cartão | Cyber Week 20% OFF (em janeiro é 20%; em dezembro chega a 30%). Meia pensão, **não reembolsável** |
+| Hoteis.com (conta do Renato, com Rewards) | R$ 11.442 | "De Luxe", meia pensão, **cancelamento grátis até 2026-12-19**, paga depois. Não aceita cupom |
+| Hoteis.com (preço para associados) | R$ 12.053 | Quarto Luxo, meia pensão, berço grátis, cancelamento grátis até 2027-01-02 |
+| Hoteis.com para 5 pessoas | R$ 20.087 | Exige 2 quartos: fora do orçamento |
+| Booking (Genius nível 3) | — | Hotel indisponível para essas datas, mesmo para 2 pessoas |
+| Google Hotéis | — | Sem preço para janeiro |
+- Cupons: não achei nenhum válido para o Solar. O PPHOTEIS10 da Hoteis.com venceu em 2026-12-01. O HOTEISPP6 talvez ainda valha, mas não serve na tarifa "De Luxe".
+- Deixei o checkout do site oficial aberto no Chrome, com total de R$ 10.177,65. Falta preencher os dados do hóspede e pagar.
+
 ## Próximos passos
 - [ ] Ligar para o Solar Pedra da Ilha e confirmar duas coisas: o berço para o bebê (5º hóspede) e até quando vale a Cyber Week. Telefone (47) 3261-8100. 📅 2026-12-07
   - Primeiro passo (2 min): salvar o número no celular.
