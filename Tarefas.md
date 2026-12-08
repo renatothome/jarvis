@@ -4,6 +4,8 @@
 > Todo dia o Jarvis escolhe no máximo 3 daqui e coloca na nota do dia.
 
 ## Com data
+- [ ] Pagar mensalidade da Catarina (Dom Bosco, R$ 3.598,09) 📅 2026-12-08
+- [ ] Pagar boleto do condomínio Cidade Viva 📅 2026-12-10
 - [ ] Pagar Conta da TIM 📅 2026-12-01
 - [ ] Exame da Marli — hoje às 9h30 (confirmar o que precisa ser feito) 📅 2026-12-01
 <!-- - [ ] Pagar IPVA 📅 2026-12-10 -->
