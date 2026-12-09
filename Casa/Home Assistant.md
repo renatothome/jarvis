@@ -31,6 +31,8 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
   regras de alimentação. Sabe data e hora atuais.
 - Voz do Assist (pipeline "Jarvis", Nabu Casa): **AntonioNeural** desde 2026-12-09 (antes NicolauNeural, que soava robótica).
   Alternativas: DonatoNeural, HumbertoNeural, ThalitaMultilingualNeural. No Apple Watch quem fala é a voz do sistema da Apple, não esta.
+- 2026-12-09: instruções do agente ganharam a seção **"Jeito de falar"**: no máximo 2 frases, tom de conversa,
+  números por extenso ("às três da tarde"), sem símbolos, sem "posso ajudar em mais algo?".
 - No PC, o microfone do Assist só funciona pelo endereço HTTPS da Nabu Casa (o local `http://192.168.1.237:8123` é bloqueado pelo navegador).
 - Se mudar alguma regra no CLAUDE.md, atualizar também aqui (Configurações → Dispositivos → Claude → Claude conversation → Reconfigurar).
 
