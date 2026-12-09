@@ -29,6 +29,9 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
   primeiro passo de 5 min, zero culpa, tempo visível), anotar → `todo.inbox`, compras → `todo.shopping_list`,
   confirmar antes de ar/TV/aspirador/câmeras/alarme, nunca envolver a Luana, não usar TV/Bose para avisos,
   regras de alimentação. Sabe data e hora atuais.
+- Voz do Assist (pipeline "Jarvis", Nabu Casa): **AntonioNeural** desde 2026-12-09 (antes NicolauNeural, que soava robótica).
+  Alternativas: DonatoNeural, HumbertoNeural, ThalitaMultilingualNeural. No Apple Watch quem fala é a voz do sistema da Apple, não esta.
+- No PC, o microfone do Assist só funciona pelo endereço HTTPS da Nabu Casa (o local `http://192.168.1.237:8123` é bloqueado pelo navegador).
 - Se mudar alguma regra no CLAUDE.md, atualizar também aqui (Configurações → Dispositivos → Claude → Claude conversation → Reconfigurar).
 
 ## 📱 Painel "Jarvis" (dashboard `jarvis-renato`)
