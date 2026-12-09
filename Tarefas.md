@@ -9,6 +9,7 @@
 - [ ] Pagar Conta da TIM 📅 2026-12-01
 - [ ] Exame da Marli — hoje às 9h30 (confirmar o que precisa ser feito) 📅 2026-12-01
 <!-- - [ ] Pagar IPVA 📅 2026-12-10 -->
+- [ ] 🪪 Poupatempo Santo André (Atrium Shopping) 9h15 — RG/CIN do Renato, Gabriel e Pedro. Protocolo PPE 407273282 (o das 10h30 foi cancelado). Levar: certidão de nascimento dos meninos + CPF (original e cópia), meu RG/CNH com CPF e certidão de casamento (original e cópia). 2ª via de adulto: R$ 57,63 (Pix/débito); 1ª via de criança é grátis ⏰ 📅 2026-12-12
 - [ ] Cancelar o Spotify Premium **pelo app da Vivo** antes de cobrar na fatura (benefício Vivo, 3 meses grátis desde 2026-12-01) ⏰ 📅 2027-02-24
 - [x] Ver o comunicado da dedetização do condomínio e preparar a casa 📅 2026-12-02
 - [x] Pagar Prevent Senior 📅 2026-11-30
