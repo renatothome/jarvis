@@ -99,6 +99,13 @@ O Renato e a esposa escolheram o Beto Carrero, com hospedagem no Solar Pedra da 
 - A meia-entrada de 2 dias deu "Produto não disponível para esta data" no site. Ficou a inteira para o de 13 anos.
 - **Carrinho final:** 3 passaportes de 2 dias + 1 infantil de 2 dias = R$ 1.239,60. **Cupom MDESTINOS10** (Melhores Destinos) dá 10% e foi aplicado: **total de R$ 1.115,64**, em até 10x sem juros. Falta fechar o pedido e pagar.
 
+## Documentos para a viagem (2026-12-09)
+- **Gabriel (13 anos):** passaporte válido, aceito como documento com foto em voo nacional. Levar também a **certidão de nascimento** (original ou cópia autenticada) para comprovar que o Renato é o pai. O RG novo está agendado, mas não é obrigatório para a viagem.
+- **Autorização da mãe:** não precisa. Pela Resolução CNJ 295/2019, menor de 16 anos viajando no Brasil com um dos pais dispensa autorização. Só muda se houver decisão judicial na guarda que restrinja viagens.
+- **Pedro e o bebê:** certidão de nascimento original ou cópia autenticada. A original do bebê também é exigida para a entrada grátis no Beto Carrero.
+- **Adultos:** documento oficial com foto.
+- [ ] Separar as certidões de nascimento do Gabriel, do Pedro e do bebê numa pasta da viagem
+
 ## Próximos passos
 - [x] Passagens LATAM compradas: ida 04/01 às 17:45 e volta 09/01 às 10:15 ✅ 2026-12-06
 - [x] Hotel Solar Pedra da Ilha reservado ✅ 2026-12-06
