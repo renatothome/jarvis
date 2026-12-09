@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arquitetura do Jarvis</title>
+<meta name="claude:search" content="Documentação técnica de um assistente pessoal montado com Claude, Home Assistant, Obsidian e GitHub. Mostra num mapa onde cada parte roda, o que fica sempre ligado, os fluxos do dia e onde uma interface visual poderia rodar. Parece uma folha de arquitetura de sistemas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: documentação técnica para o dono do sistema, calma e exata
+   IDEA folha de arquitetura de sistema, como o mapa de um painel elétrico da casa
+   PICTURE mapa dos 6 lugares onde o Jarvis vive, com setas rotuladas; o Raspberry Pi em destaque
+   COLOUR faixa azul-oxford, painéis brancos, magenta para o que fica sempre ligado
+   TYPE Red Hat Display 700 + Red Hat Text
+   LAYOUT faixa de título com a conclusão; mapa largo; tabelas e listas em colunas; em celular tudo empilha */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#121826,#e8ecf6);--mute:light-dark(#4b5568,#a9b3c9);--band:#0b1f4b;--panel:light-dark(#f3f5fa,#0f1b3d);--line:light-dark(#d5dbe8,#24325a);--acc:light-dark(#c8104f,#ff4d8a);--blue:light-dark(#1a3a8f,#8fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,4.6vw,48px);font-weight:700;text-wrap:balance}
+h2{font-size:clamp(24px,2.6vw,30px);font-weight:700;margin-bottom:14px;text-wrap:balance}
+h3{font-size:18px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--band);color:#fff}
+.top p{color:#d8e0f5;font-size:18px;margin-top:14px}
+.top b{color:#fff}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.nav a{color:#fff;text-decoration:none;border:1px solid #3b5291;border-radius:99px;padding:6px 14px;font-size:14px}
+.nav a:hover,.nav a:focus-visible{background:#1c3570;outline:none}
+.map{background:var(--panel);border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto}
+figure{margin:0}
+figure svg{display:block;width:100%;min-width:760px;height:auto;color:var(--ink)}
+figcaption{color:var(--mute);font-size:14px;margin-top:10px;max-width:80ch}
+.box{fill:light-dark(#fff,#0a1430);stroke:var(--line);stroke-width:1.5}
+.on{fill:light-dark(#fff0f5,#2a0f22);stroke:var(--acc);stroke-width:2.5}
+.t1{font:700 15px "Red Hat Display",sans-serif;fill:currentColor}
+.t2{font:500 13px "Red Hat Text",sans-serif;fill:var(--mute)}
+.tl{font:600 12.5px "Red Hat Text",sans-serif;fill:var(--blue);paint-order:stroke;stroke:var(--panel);stroke-width:5px}
+.ta{font:700 12px "Red Hat Text",sans-serif;fill:var(--acc)}
+.arr{stroke:var(--blue);stroke-width:1.8;fill:none}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.card p,.card li{font-size:15px}
+.card ul{margin:0;padding-left:18px}
+.pill{display:inline-block;font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;margin-bottom:8px}
+.pill.on24{background:var(--acc);color:#fff}
+.pill.off{background:var(--line);color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-family:"Red Hat Display",sans-serif;font-size:14px;color:var(--mute);font-weight:700}
+td:first-child{font-weight:600}
+.time{white-space:nowrap;font-variant-numeric:tabular-nums;font-family:"Red Hat Display",sans-serif;font-weight:700;color:var(--blue);width:1%}
+code{font-size:.92em;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:0 4px;overflow-wrap:anywhere}
+.rec{border:2px solid var(--acc)}
+.rec .pill{background:var(--acc);color:#fff}
+.verdict{font-weight:700}
+.step{border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin-top:18px;max-width:70ch}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band top"><div class="wrap">
+<h1>Arquitetura do Jarvis</h1>
+<p>O Jarvis vive em <b>seis lugares</b>. O coração é o <b>Raspberry Pi com o Home Assistant</b>, que fica ligado 24 horas e manda todos os avisos. A <b>rotina do bom-dia roda na nuvem</b>, então funciona mesmo com o Dell desligado. O <b>GitHub guarda a memória</b> (notas e tarefas), e o <b>Dell G15</b> só entra quando você conversa comigo.</p>
+<nav class="nav scroll" aria-label="Seções">
+<a href="#mapa">Mapa</a><a href="#onde">Onde roda cada coisa</a><a href="#dia">Um dia do Jarvis</a><a href="#fragil">Pontos frágeis</a><a href="#interface">Interface visual</a>
+</nav>
+</div></header>
+
+<section class="band map" id="mapa"><div class="wrap">
+<h2>O mapa</h2>
+<div class="scroll">
+<figure>
+<svg viewBox="0 0 1000 560" role="img" aria-label="Mapa: Dell, GitHub e nuvem da Anthropic em cima; você, Raspberry Pi com Home Assistant e Google embaixo. O Raspberry Pi fica sempre ligado e é quem fala com você.">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--blue)"/></marker></defs>
+<!-- linha de cima -->
+<rect class="box" x="30" y="40" width="240" height="140" rx="10"/>
+<text class="t1" x="50" y="72">Dell G15</text>
+<text class="t2" x="50" y="96">app Claude · Claude Code</text>
+<text class="t2" x="50" y="116">pasta E:\Jarvis (Obsidian)</text>
+<text class="t2" x="50" y="136">Remote Control p/ o celular</text>
+<text class="t2" x="50" y="160">liga só quando você usa</text>
+
+<rect class="box" x="380" y="40" width="240" height="140" rx="10"/>
+<text class="t1" x="400" y="72">GitHub</text>
+<text class="t2" x="400" y="96">renatothome/jarvis</text>
+<text class="t2" x="400" y="116">memória: notas, tarefas,</text>
+<text class="t2" x="400" y="136">diário, skills, regras</text>
+<text class="t2" x="400" y="160">sempre no ar</text>
+
+<rect class="box" x="730" y="40" width="240" height="140" rx="10"/>
+<text class="t1" x="750" y="72">Nuvem da Anthropic</text>
+<text class="t2" x="750" y="96">rotinas agendadas</text>
+<text class="t2" x="750" y="116">bom-dia seg–sex 08:15</text>
+<text class="t2" x="750" y="136">nota mensal do HA (dia 8)</text>
+<text class="t2" x="750" y="160">roda sem o seu PC</text>
+
+<!-- linha de baixo -->
+<rect class="box" x="30" y="370" width="240" height="160" rx="10"/>
+<text class="t1" x="50" y="402">Você</text>
+<text class="t2" x="50" y="426">iPhone: app HA, avisos,</text>
+<text class="t2" x="50" y="446">atalho "Inbox Jarvis"</text>
+<text class="t2" x="50" y="466">Echo Show 8 do escritório</text>
+<text class="t2" x="50" y="486">Alexa: "estou saindo",</text>
+<text class="t2" x="50" y="506">"vou trabalhar"</text>
+
+<rect class="on" x="380" y="350" width="240" height="190" rx="10"/>
+<text class="ta" x="400" y="376">sempre ligado</text>
+<text class="t1" x="400" y="400">Raspberry Pi · Home Assistant</text>
+<text class="t2" x="400" y="424">listas Hoje, Inbox, Compras</text>
+<text class="t2" x="400" y="444">agenda Lembretes Jarvis</text>
+<text class="t2" x="400" y="464">lembrete em camadas</text>
+<text class="t2" x="400" y="484">agente Jarvis (Claude Haiku)</text>
+<text class="t2" x="400" y="504">painéis Jarvis e Echo Show</text>
+<text class="t2" x="400" y="524">acesso de fora: Nabu Casa</text>
+
+<rect class="box" x="730" y="370" width="240" height="160" rx="10"/>
+<text class="t1" x="750" y="402">Google</text>
+<text class="t2" x="750" y="426">Gmail (escolas, contas,</text>
+<text class="t2" x="750" y="446">Poupatempo…)</text>
+<text class="t2" x="750" y="466">Agenda Principal</text>
+<text class="t2" x="750" y="486">agenda Contas Renato</text>
+<text class="t2" x="750" y="506">Drive (circulares em PDF)</text>
+
+<!-- setas -->
+<line class="arr" x1="274" y1="100" x2="376" y2="100" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text class="tl" x="325" y="90" text-anchor="middle">git sync</text>
+<line class="arr" x1="624" y1="100" x2="726" y2="100" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text class="tl" x="675" y="90" text-anchor="middle">clona / salva</text>
+<line class="arr" x1="230" y1="184" x2="420" y2="346" marker-end="url(#ah)"/>
+<text class="tl" x="300" y="272" text-anchor="middle">MCP do HA</text>
+<line class="arr" x1="770" y1="184" x2="580" y2="346" marker-end="url(#ah)"/>
+<text class="tl" x="700" y="272" text-anchor="middle">MCP do HA</text>
+<line class="arr" x1="880" y1="184" x2="880" y2="366" marker-end="url(#ah)"/>
+<text class="tl" x="886" y="280">lê e-mail e agenda</text>
+<line class="arr" x1="376" y1="425" x2="274" y2="425" marker-end="url(#ah)"/>
+<text class="tl" x="325" y="415" text-anchor="middle">avisos</text>
+<line class="arr" x1="274" y1="485" x2="376" y2="485" marker-end="url(#ah)"/>
+<text class="tl" x="325" y="475" text-anchor="middle">voz, "feito"</text>
+</svg>
+<figcaption>Você recebe todos os avisos pelo Raspberry Pi. Eu (aqui no Dell) e a rotina da nuvem mexemos na casa pelo MCP do Home Assistant, e os dois guardam o que aprendem no GitHub. O Dell também lê Gmail e agenda pelos conectores, igual à nuvem (a seta foi omitida para o mapa ficar limpo).</figcaption>
+</figure>
+</div>
+</div></section>
+
+<section class="band" id="onde"><div class="wrap">
+<h2>Onde roda cada coisa</h2>
+<div class="cols">
+<div class="card">
+<span class="pill on24">24 h</span>
+<h3>Raspberry Pi: Home Assistant</h3>
+<ul>
+<li>Home Assistant 2026.11, na casa Cidade Viva, com Zigbee2MQTT, Mosquitto, AppDaemon, Music Assistant e Alexa Media Player.</li>
+<li><b>Listas:</b> <code>todo.hoje</code> (as 3 do dia), <code>todo.inbox</code>, <code>todo.shopping_list</code>.</li>
+<li><b>Agenda</b> <code>calendar.lembretes_jarvis</code>: todo evento vira lembrete em camadas na hora marcada.</li>
+<li><b>Script</b> <code>jarvis_lembrete_em_camadas</code>: push urgente com "OK, vi" + fala na Echo Show, repetindo até você confirmar. As luzes não piscam mais, porque são relé.</li>
+<li><b>Agente "Jarvis"</b> no Assist (Claude Haiku 5.5) e a tarefa de IA que sugere o jantar.</li>
+<li><b>Painéis:</b> "Jarvis" e "Echo Show", que só você vê.</li>
+<li><b>Acesso de fora de casa:</b> Nabu Casa. É também por onde eu e a nuvem entramos.</li>
+</ul>
+</div>
+<div class="card">
+<span class="pill on24">24 h</span>
+<h3>Nuvem da Anthropic: rotinas</h3>
+<ul>
+<li><b>Bom dia</b>, seg–sex 08:15 (Claude Sonnet 5.5): clona o vault do GitHub, lê agenda, Gmail e casa, escreve o diário, atualiza o painel, manda o push "Bom dia ☀️" e salva no GitHub.</li>
+<li><b>Nota mensal do Home Assistant</b>, todo dia 8: avalia a versão nova e escreve no repositório <code>renatothome/homeassistant</code>. Não instala nada.</li>
+<li><b>Lembretes avulsos</b> que você pediu para conferir numa data futura.</li>
+<li>Você vê e edita tudo em claude.ai/code, na parte de rotinas.</li>
+</ul>
+</div>
+<div class="card">
+<span class="pill on24">24 h</span>
+<h3>GitHub: a memória</h3>
+<ul>
+<li>Repositório particular <code>renatothome/jarvis</code>, que é o próprio vault do Obsidian.</li>
+<li><code>CLAUDE.md</code> com as regras, <code>Eu.md</code>, <code>Tarefas.md</code>, <code>Inbox.md</code>, <code>Diario/</code>, <code>Pessoas/</code>, <code>Areas/</code>, <code>Casa/</code>, <code>Projetos/</code>.</li>
+<li><code>.claude/skills/</code>: bom-dia, capturar, destravar, fechar-dia, revisao-semanal.</li>
+<li>A configuração da casa fica em outro repositório: <code>renatothome/homeassistant</code>.</li>
+</ul>
+</div>
+<div class="card">
+<span class="pill off">liga quando você usa</span>
+<h3>Dell G15: conversa e Obsidian</h3>
+<ul>
+<li>App Claude (aba Code), aberto na pasta <code>E:\Jarvis</code>. É onde está esta conversa.</li>
+<li><b>Remote Control:</b> você fala comigo pelo celular, mas só com o Dell ligado e acordado.</li>
+<li><b>Obsidian</b> com o plugin Git: envia e baixa do GitHub a cada 10 min, quando está aberto.</li>
+<li>Depois de cada mudança eu faço commit, pull e push sozinho.</li>
+</ul>
+</div>
+<div class="card">
+<span class="pill on24">24 h</span>
+<h3>Google: conectores</h3>
+<ul>
+<li>Gmail: escolas (ClipEscola, Arbos, Dom Bosco), contas, Poupatempo. Eu só leio: e-mail sai só com a sua confirmação.</li>
+<li>Agenda Principal e Contas Renato: compromissos e vencimentos.</li>
+<li>Drive: circulares do Lumière em PDF.</li>
+</ul>
+</div>
+<div class="card">
+<span class="pill off">com você</span>
+<h3>Seus aparelhos</h3>
+<ul>
+<li><b>iPhone:</b> app do Home Assistant (avisos, painel), atalho da Siri "Inbox Jarvis" e app Claude.</li>
+<li><b>Echo Show 8 do escritório:</b> fala os lembretes e mostra o painel no Silk. As Echos da Marli e do Gabriel ficam de fora.</li>
+<li><b>Rotinas da Alexa:</b> "estou saindo" (apaga a casa e avisa janelas abertas) e "vou trabalhar" (liga o T14 e lê o bom-dia).</li>
+<li>Fora dos avisos: TV da sala, caixa Bose e tablet da parede.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="dia" style="background:var(--panel)"><div class="wrap">
+<h2>Um dia do Jarvis</h2>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Quando</th><th>O quê</th><th>Onde roda</th></tr></thead>
+<tbody>
+<tr><td class="time">08:15</td><td>Bom-dia: diário, até 3 prioridades, painel, push no iPhone, lembrete de contas que vencem.</td><td>Nuvem → HA e GitHub</td></tr>
+<tr><td class="time">a qualquer hora</td><td>"Anota…" ou "comprar…" pela voz ou pelo atalho → Inbox ou Compras.</td><td>HA</td></tr>
+<tr><td class="time">a qualquer hora</td><td>Evento da agenda Lembretes Jarvis começa → lembrete em camadas.</td><td>HA</td></tr>
+<tr><td class="time">ao fim do ciclo</td><td>"A roupa terminou" (de madrugada, espera até as 7h).</td><td>HA</td></tr>
+<tr><td class="time">17:00</td><td>Sugestão de jantar sem glúten, açúcar e gordura, sem repetir os últimos pratos.</td><td>HA + Claude</td></tr>
+<tr><td class="time">17:40</td><td>"Buscar as crianças" (seg–sex, para buscar às 18h).</td><td>HA</td></tr>
+<tr><td class="time">quando você chama</td><td>Conversas como esta: planejar, capturar, ler comunicados e criar lembretes.</td><td>Dell (ou celular via Remote Control)</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section class="band" id="fragil"><div class="wrap">
+<h2>Os pontos frágeis</h2>
+<div class="cols">
+<div class="card"><h3>Fonte do Raspberry Pi</h3><p>Tem alerta de subtensão desde 20/11. Se o Pi cair, caem todos os avisos. É a peça mais importante para trocar.</p></div>
+<div class="card"><h3>Dell desligado</h3><p>Sem o Dell, a conversa comigo pelo celular não funciona. O bom-dia e todos os avisos continuam normalmente.</p></div>
+<div class="card"><h3>Layers da Catarina</h3><p>O Layers não manda os comunicados por e-mail, então hoje eles chegam pelo seu print. O robô para isso está anotado para depois.</p></div>
+<div class="card"><h3>Conexão com o HA</h3><p>Às vezes o MCP do Home Assistant não responde, principalmente logo depois de reiniciar. Aí eu espero e tento de novo.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="interface" style="background:var(--panel)"><div class="wrap">
+<h2>Onde rodar uma interface visual</h2>
+<p>A tela precisa estar <b>sempre no ar</b> e mostrar <b>dados ao vivo</b>: listas, lembretes e casa. Por isso o melhor lugar é o Home Assistant, que já roda 24 h e já está no seu iPhone, na Echo Show e no tablet.</p>
+<div class="cols">
+<div class="card rec">
+<span class="pill">recomendado</span>
+<h3>1. Dentro do Home Assistant</h3>
+<p>Reformar o painel "Jarvis" com um tema próprio e cards bonitos da loja da comunidade (HACS). O visual fica moderno, com o seu dia em destaque.</p>
+<ul><li>Sempre no ar, no Pi</li><li>Dados ao vivo e botões que funcionam</li><li>Abre no iPhone, na Echo Show e no tablet</li></ul>
+<p class="verdict">Melhor custo-benefício.</p>
+</div>
+<div class="card">
+<h3>2. App web próprio no Raspberry Pi</h3>
+<p>Uma página feita do zero, servida pelo Pi e com acesso ao HA. Dá liberdade total de design.</p>
+<ul><li>Visual 100% livre</li><li>Mais trabalho para manter e um risco a mais num Pi que já está com a fonte fraca</li></ul>
+<p class="verdict">Vale como fase 2, depois da fonte nova.</p>
+</div>
+<div class="card">
+<h3>3. No Dell (local)</h3>
+<p>Um app rodando no seu computador.</p>
+<ul><li>Some quando o Dell desliga ou dorme</li><li>Não aparece no celular fora de casa</li></ul>
+<p class="verdict">Não recomendo.</p>
+</div>
+</div>
+<div class="step"><b>Primeiro passo (5 min):</b> me mande 1 ou 2 prints de interfaces que você achou bonitas. Com eles eu desenho a nova cara do painel Jarvis antes de mexer no HA.</div>
+</div></section>
+
+<footer class="band"><div class="wrap">Levantado pelo Jarvis em 09/12/2026 a partir do vault, das rotinas e da configuração do Home Assistant. Senhas, tokens e endereços de acesso ficaram de fora de propósito.</div></footer>
+</body>
+</html>
