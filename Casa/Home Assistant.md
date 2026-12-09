@@ -33,6 +33,8 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
   Alternativas: DonatoNeural, HumbertoNeural, ThalitaMultilingualNeural. No Apple Watch quem fala é a voz do sistema da Apple, não esta.
 - 2026-12-09: instruções do agente ganharam a seção **"Jeito de falar"**: no máximo 2 frases, tom de conversa,
   números por extenso ("às três da tarde"), sem símbolos, sem "posso ajudar em mais algo?".
+- 2026-12-09: `weather.forecast_home` exposto ao Assist (apelidos "tempo", "previsão do tempo"). O agente vê o tempo
+  **atual**, mas não a previsão por hora; para isso precisaria de um script com `weather.get_forecasts` exposto ao Assist.
 - No PC, o microfone do Assist só funciona pelo endereço HTTPS da Nabu Casa (o local `http://192.168.1.237:8123` é bloqueado pelo navegador).
 - Se mudar alguma regra no CLAUDE.md, atualizar também aqui (Configurações → Dispositivos → Claude → Claude conversation → Reconfigurar).
 
