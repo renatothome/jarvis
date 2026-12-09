@@ -1,7 +1,7 @@
 # 🏫 Escolas
 
 > O Jarvis atualiza esta nota quando chegam comunicados e usa a seção **Próximas datas** no /bom-dia.
-> Última varredura de e-mails: 2026-12-01 (circular Arbos de dezembro lida).
+> Última varredura de e-mails: 2026-12-09 (Arbos: comunicado "Somos Pentacampeões" – circuito escolar, PDF não lido).
 
 ## Quem estuda onde
 | Filho | Escola | Como a escola se comunica |
