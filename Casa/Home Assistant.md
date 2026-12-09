@@ -37,6 +37,10 @@ Sala · Cozinha · Suíte Casal · Lavabo · Quarto Meninos · Quarto Catarina �
   com primeiro passo), próximos lembretes (`calendar.lembretes_jarvis`), jantar de hoje, Inbox, compras e
   botão para falar com o Jarvis.
 - Atualizado todo dia pelo /bom-dia (rotina na nuvem). Criado em 2026-11-26.
+- **Visual novo em 2026-12-09:** tema `Catppuccin Mocha` só nesta view (o tema padrão da casa não mudou),
+  relógio com tempo animado (`clock-weather-card`), card do **próximo lembrete com contagem** ("daqui 2h13"),
+  recado do bom-dia em destaque, jantar e botão de voz em cards Mushroom, cantos arredondados via card-mod.
+  Chips no topo: Hoje / Inbox / Compras / Falar com o Jarvis. Se algo quebrar após atualizar o HA, suspeitar do card-mod primeiro.
 
 ## 🖥️ Painel "Echo Show" (dashboard `echo-show`, só o Renato vê) — criado em 2026-12-01
 - Aba **Áreas comuns** (Varanda, Sala, Cozinha, Escritório) e aba **Quartos** (Catarina, Meninos, Suíte, Closet).
