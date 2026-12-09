@@ -102,9 +102,9 @@ O Renato e a esposa escolheram o Beto Carrero, com hospedagem no Solar Pedra da 
 ## Documentos para a viagem (2026-12-09)
 - **Gabriel (13 anos):** passaporte válido, aceito como documento com foto em voo nacional. Levar também a **certidão de nascimento** (original ou cópia autenticada) para comprovar que o Renato é o pai. O RG novo está agendado, mas não é obrigatório para a viagem.
 - **Autorização da mãe:** não precisa. Pela Resolução CNJ 295/2019, menor de 16 anos viajando no Brasil com um dos pais dispensa autorização. Só muda se houver decisão judicial na guarda que restrinja viagens.
-- **Pedro e o bebê:** certidão de nascimento original ou cópia autenticada. A original do bebê também é exigida para a entrada grátis no Beto Carrero.
+- **Pedro e Catarina:** têm RG, que vale para o voo e já prova a filiação. Por segurança, levar também a **certidão original da Catarina**: a regra do Beto Carrero para a entrada grátis de bebê cita a certidão de nascimento original.
 - **Adultos:** documento oficial com foto.
-- [ ] Separar as certidões de nascimento do Gabriel, do Pedro e do bebê numa pasta da viagem
+- [ ] Separar numa pasta da viagem: passaporte e certidão do Gabriel, RG do Pedro, RG e certidão original da Catarina
 
 ## Próximos passos
 - [x] Passagens LATAM compradas: ida 04/01 às 17:45 e volta 09/01 às 10:15 ✅ 2026-12-06
