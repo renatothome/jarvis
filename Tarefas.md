@@ -22,8 +22,12 @@
 - [ ] Pagar a fatura do Lumière (Escolaweb avisou "vence em 9 dias") 📅 2026-12-05
 - [ ] Viagem do Beto Carrero: ligar no Solar Pedra da Ilha, (47) 3261-8100, e pedir berço para o bebê. Ver [[2027-01 Aniversario Pedro]] 📅 2026-12-07
 - [ ] Comprar os ingressos do Beto Carrero (passaporte de 2 dias, o bebê não paga) 📅 2026-12-15
+- [ ] Tirar a certidão de nascimento do Pedro e da Catarina (para a viagem; o Poupatempo de 12/12 também pede a dos meninos) 📅 2026-12-10
+- [ ] Pagar Condomínio Itapema (R$ 1.239,77) e Escola do Gabriel 📅 2026-12-10
+- [ ] Pedro: conferir cadastro no Portal do Aluno Arbos 📅 2026-12-11
 
 ## Próximas (sem data)
+- [ ] Pegar o Gabriel (captura por voz — confirmar quando/onde)
 - [ ] Anunciar a cafeteira e o ar-condicionado para vender
 - [ ] Montar o escritório
 - [ ] Montar o depósito com as prateleiras
