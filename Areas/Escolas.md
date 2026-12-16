@@ -22,6 +22,7 @@
 - **2026-12-04 (sex)** — Dom Bosco (Catarina, Berçário): **encerramento** + amigo secreto de **livro infantil** da faixa etária (quem participa leva o livrinho) ⏰ (comprar 02/12 9h; levar 19h45 de 03/12)
 - **2026-12-08 (ter)** — Dom Bosco (Catarina): conselho de classe — **sem aula** (exceto Integral) ⏰ (19h30 de 07/12)
 - **2026-12-14 (seg)** — Dom Bosco (Catarina): plantão com a professora, 8h–11h ou 13h–16h ⏰ (7h30 do dia)
+- **2026-12-17 (qui)** — Escola da Catarina (São Caetano do Sul): **reunião às 8h** com a coordenadora do berçário ⏰ (7h15 do dia)
 - **2026-12-14 a 2027-01-12** — Dom Bosco: recesso do Integral (volta 13/01). Secretaria fechada 22/12 a 10/01.
 - **2027-01-27** — Dom Bosco: início do ano letivo 2027
 - **2026-12-17 (qui)** — Arbos (Pedro): encerramento da Ed. Infantil e do Integral + confraternização ⏰ (19h30 de 16/12)
