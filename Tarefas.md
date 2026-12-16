@@ -4,7 +4,7 @@
 > Todo dia o Jarvis escolhe no máximo 3 daqui e coloca na nota do dia.
 
 ## Com data
-- [ ] Pagar mensalidade da Catarina (Dom Bosco, R$ 3.598,09) 📅 2026-12-08
+- [x] Pagar mensalidade da Catarina (Dom Bosco, R$ 3.598,09) 📅 2026-12-08 ✅ 2026-12-16
 - [ ] Pagar boleto do condomínio Cidade Viva 📅 2026-12-10
 - [ ] Verificar o cadastro do IPTU do Cidade Viva ⏰ 📅 2026-12-10
 - [ ] Reunião com a coordenadora do berçário da Catarina, 8h, Arbos São Caetano do Sul ⏰ 📅 2026-12-17
