@@ -4,6 +4,7 @@
 > Todo dia o Jarvis escolhe no máximo 3 daqui e coloca na nota do dia.
 
 ## Com data
+- [ ] Pedro: decidir Santo André x São Caetano e, se ficar em SA, mandar o Termo de Adesão ao Integral 2027 (ver [[Escolas]]) 📅 2026-12-18
 - [x] Pagar mensalidade da Catarina (Dom Bosco, R$ 3.598,09) 📅 2026-12-08 ✅ 2026-12-16
 - [ ] Pagar boleto do condomínio Cidade Viva 📅 2026-12-10
 - [ ] Verificar o cadastro do IPTU do Cidade Viva ⏰ 📅 2026-12-10
