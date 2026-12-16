@@ -31,6 +31,7 @@
 - [ ] Assinar o documento Docusign da indenização do sinistro (Porto Seguro) 📅 2026-12-11
 
 ## Próximas (sem data)
+- [ ] Passar no Dom Bosco (Santo André) para pagar a foto lembrança da Catarina — secretaria fecha de 22/12 a 10/01
 - [ ] Pegar o Gabriel (captura por voz — confirmar quando/onde)
 - [ ] Anunciar a cafeteira e o ar-condicionado para vender
 - [ ] Montar o escritório
