@@ -1,7 +1,7 @@
 # 🏫 Escolas
 
 > O Jarvis atualiza esta nota quando chegam comunicados e usa a seção **Próximas datas** no /bom-dia.
-> Última varredura de e-mails: 2026-12-16 (nenhum comunicado novo; Luana mandou e-mail à Arbos sobre machucado do Pedro).
+> Última varredura de e-mails: 2026-12-17 (Arbos: pendência de contrato de matrícula 2027 da Catarina — Renato já pediu esclarecimento em 12-16). Anterior: 2026-12-16 (nenhum comunicado novo; Luana mandou e-mail à Arbos sobre machucado do Pedro).
 
 ## Quem estuda onde
 | Filho | Escola | Como a escola se comunica |

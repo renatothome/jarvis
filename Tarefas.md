@@ -31,6 +31,9 @@
 - [ ] Levar o carro para consertar (de manhã) 📅 2026-12-14
 - [ ] Assinar o documento Docusign da indenização do sinistro (Porto Seguro) 📅 2026-12-11
 
+- [ ] Porto Seguro: recibo de indenização do sinistro precisa ser assinado pelo proprietário legal do carro (ver e-mail "Pendência para o pagamento do sinistro") 📅 2026-12-17
+- [ ] Pagar/conferir o boleto do condomínio de 12/2026 (Moraes) 📅 2026-12-17
+
 ## Próximas (sem data)
 - [ ] Passar no Dom Bosco (Santo André) para pagar a foto lembrança da Catarina — secretaria fecha de 22/12 a 10/01
 - [ ] Pegar o Gabriel (captura por voz — confirmar quando/onde)
