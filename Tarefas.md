@@ -4,7 +4,8 @@
 > Todo dia o Jarvis escolhe no máximo 3 daqui e coloca na nota do dia.
 
 ## Com data
-- [ ] Pedro: decidir Santo André x São Caetano e, se ficar em SA, mandar o Termo de Adesão ao Integral 2027 (ver [[Escolas]]) 📅 2026-12-18
+- [ ] Pedro: mandar o Termo de Adesão ao Integral 2027 (Arbos Santo André) assinado — 1º passo: abrir o e-mail "ADESÃO - PERÍODO INTEGRAL 2027" e imprimir o termo (ver [[Escolas]]) 📅 2026-12-18
+- [ ] Pedro: contratar a alimentação do Integral 2027 com a M&P Gourmet (contato em [[Escolas]]) 📅 2026-12-18
 - [x] Pagar mensalidade da Catarina (Dom Bosco, R$ 3.598,09) 📅 2026-12-08 ✅ 2026-12-16
 - [ ] Pagar boleto do condomínio Cidade Viva 📅 2026-12-10
 - [ ] Verificar o cadastro do IPTU do Cidade Viva ⏰ 📅 2026-12-10
@@ -35,7 +36,7 @@
 - [ ] Pagar/conferir o boleto do condomínio de 12/2026 (Moraes) 📅 2026-12-17
 
 ## Próximas (sem data)
-- [ ] Passar no Dom Bosco (Santo André) para pagar a foto lembrança da Catarina — secretaria fecha de 22/12 a 10/01
+- [ ] Buscar (e pagar) a foto lembrança da Catarina no Dom Bosco (Santo André) — secretaria fecha de 22/12 a 10/01 ⏰ 📅 2026-12-18
 - [ ] Pegar o Gabriel (captura por voz — confirmar quando/onde)
 - [ ] Anunciar a cafeteira e o ar-condicionado para vender
 - [ ] Montar o escritório

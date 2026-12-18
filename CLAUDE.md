@@ -61,6 +61,14 @@ Convenções:
   Se o push for bloqueado por permissão, avise em uma linha (a regra de permissão fica em
   `.claude/settings.local.json`, que só o Renato edita).
 
+## Jarvis + Claude Duet (decisão do Renato, 2026-12-18)
+O Renato também usa o **Claude Duet** (app no celular). Para não existirem duas listas:
+- **Olhar:** painel "Jarvis" no app do Home Assistant (`jarvis-renato`). É o único lugar que ele precisa abrir.
+- **Jogar coisas:** Duet. Ele anota em `todo.inbox`; lembrete com hora vira evento em `calendar.lembretes_jarvis`.
+- **Organizar:** Jarvis. Só o Jarvis mexe no vault, escolhe as prioridades e manda o resumo da manhã.
+- A lista oficial é o vault (`Tarefas.md`). O Obsidian fica nos bastidores: não mande o Renato abrir notas para se achar.
+- Item do Duet no Inbox é captura como qualquer outra: distribua no /bom-dia ou no /capturar, sem duplicar o que já existe.
+
 ## Skills disponíveis
 - `/bom-dia` — briefing da manhã e nota do dia
 - `/capturar` — joga algo no Inbox e/ou esvazia o Inbox
