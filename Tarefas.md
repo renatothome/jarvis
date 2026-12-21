@@ -4,7 +4,7 @@
 > Todo dia o Jarvis escolhe no máximo 3 daqui e coloca na nota do dia.
 
 ## Com data
-- [ ] Pedro: mandar o Termo de Adesão ao Integral 2027 (Arbos Santo André) assinado — 1º passo: abrir o e-mail "ADESÃO - PERÍODO INTEGRAL 2027" e imprimir o termo (ver [[Escolas]]) 📅 2026-12-18
+- [x] Pedro: mandar o Termo de Adesão ao Integral 2027 (Arbos Santo André) assinado — 1º passo: abrir o e-mail "ADESÃO - PERÍODO INTEGRAL 2027" e imprimir o termo (ver [[Escolas]]) 📅 2026-12-18 ✅ 2026-12-18
 - [ ] Pedro: contratar a alimentação do Integral 2027 com a M&P Gourmet (contato em [[Escolas]]) 📅 2026-12-18
 - [x] Pagar mensalidade da Catarina (Dom Bosco, R$ 3.598,09) 📅 2026-12-08 ✅ 2026-12-16
 - [ ] Pagar boleto do condomínio Cidade Viva 📅 2026-12-10
@@ -33,9 +33,12 @@
 - [ ] Assinar o documento Docusign da indenização do sinistro (Porto Seguro) 📅 2026-12-11
 
 - [ ] Porto Seguro: recibo de indenização do sinistro precisa ser assinado pelo proprietário legal do carro (ver e-mail "Pendência para o pagamento do sinistro") 📅 2026-12-17
-- [ ] Pagar/conferir o boleto do condomínio de 12/2026 (Moraes) 📅 2026-12-17
+- [ ] Pagar/conferir o boleto do condomínio de 12/2026 (Moraes) — vence 2026-12-28 📅 2026-12-28
+- [ ] Localiza: devolver ou prorrogar o carro (contrato SADF161047 vence 2026-12-21) 📅 2026-12-21
 
 ## Próximas (sem data)
+- [ ] Catarina (Berçário, Arbos SCS): comprar os materiais 2027 — lista completa em [[Escolas]] (papelaria da escola fecha de 21/12 a 03/01; taxa do material didático só depois)
+- [ ] Criar o widget no iPhone para receber o diário e as mensagens do Jarvis (ver [[Montar o Jarvis]])
 - [ ] Buscar (e pagar) a foto lembrança da Catarina no Dom Bosco (Santo André) — secretaria fecha de 22/12 a 10/01 ⏰ 📅 2026-12-18
 - [ ] Pegar o Gabriel (captura por voz — confirmar quando/onde)
 - [ ] Anunciar a cafeteira e o ar-condicionado para vender

@@ -75,3 +75,9 @@
 - **Termo de uso de imagem** no Portal do Aluno é obrigatório responder — enquanto não responder, o Portal fica bloqueado.
 - Mudança de período 2027: prazo foi 3–9/11 (já passou).
 - Contatos: coordenação daniela.cabrera@arbos.com.br · orientação daniela.scotti@arbos.com.br · secretaria matriculaonline_sa@arbos.com.br
+
+## Lista de materiais 2027 — Catarina (Berçário 1 e 2, Arbos São Caetano) — capturado em 2026-12-21
+- Material: avental infantil; bloco criativo A3 (~24 folhas); massa adesiva Multi Tack (1 cx); tinta plástica 6 cores (1 cx); 10 folhas de plastificação A4 175 micras; massa de modelar à base de argila 500 g; massa de modelar 500 g (qualquer cor); fita adesiva transparente ~48 mm x 50 m; fita de cetim 10 m; cola líquida 225 g; etiquetas com nome à prova d'água 4 cm (10 un); caixa organizadora Sanremo 4,3 L ref. 955; 3 m de tecido liso ou estampado; 1 livro infantil para a idade.
+- Higiene/rotina (tudo com nome): babador de silicone; 2 chupetas (se usar); manta, lençol e travesseiro; escova ou pente; 2 mamadeiras ou copos (leite e água); necessaire com escova e pasta de dente; fraldas (1 pct); lenço umedecido (1 pct); pomada para assaduras; sabonete líquido; termômetro simples; toalha de banho.
+- Mochila com 2 trocas de roupa de calor e 2 de frio.
+- Taxa de material didático: paga na papelaria da escola (fechada de 21/12 a 03/01).
