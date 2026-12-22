@@ -99,6 +99,13 @@ O Renato e a esposa escolheram o Beto Carrero, com hospedagem no Solar Pedra da 
 - A meia-entrada de 2 dias deu "Produto não disponível para esta data" no site. Ficou a inteira para o de 13 anos.
 - **Carrinho final:** 3 passaportes de 2 dias + 1 infantil de 2 dias = R$ 1.239,60. **Cupom MDESTINOS10** (Melhores Destinos) dá 10% e foi aplicado: **total de R$ 1.115,64**, em até 10x sem juros. Falta fechar o pedido e pagar.
 
+### Atualização dos ingressos (2026-12-22): vale esta, não a de 2026-12-06
+- O MDESTINOS10 parou de funcionar. **MDESTINOS15 (15%) testado e aceito** no site oficial.
+- O infantil de 2 dias subiu para R$ 251,90, então o **passe grátis de aniversariante passou a compensar** (semana de 03 a 09/01) e soma com o cupom.
+- Carrinho: 3 passaportes de 2 dias a partir de 05/01 (R$ 1.079,70) + aniversariante grátis em 05/01 + infantil de 1 dia em 08/01 (R$ 139,90) = **R$ 1.036,68** com o cupom.
+- Correção: o preço do passaporte de 2 dias varia conforme o 1º dia. Em 05/01 é R$ 359,90; em 06 ou 07/01 aparece R$ 314. Começando em 06/01, o total estimado cai para cerca de R$ 922.
+- Na catraca, no dia do passe grátis: os 3 pagantes entram junto com o Pedro, com o RG original dele.
+
 ## Documentos para a viagem (2026-12-09)
 - **Gabriel (13 anos):** passaporte válido, aceito como documento com foto em voo nacional. Levar também a **certidão de nascimento** (original ou cópia autenticada) para comprovar que o Renato é o pai. O RG novo está agendado, mas não é obrigatório para a viagem.
 - **Autorização da mãe:** não precisa. Pela Resolução CNJ 295/2019, menor de 16 anos viajando no Brasil com um dos pais dispensa autorização. Só muda se houver decisão judicial na guarda que restrinja viagens.
